@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-21T12:30:47 IST" name="Default suite" finished-at="2026-02-21T12:30:47 IST" duration-ms="174">
+    <groups>
+    </groups>
+    <test started-at="2026-02-21T12:30:47 IST" name="Default test" finished-at="2026-02-21T12:30:47 IST" duration-ms="174">
+      <class name="apiDemo.DeselizationData">
+        <test-method signature="m2()[pri:0, instance:apiDemo.DeselizationData@243c4f91]" started-at="2026-02-21T12:30:47 IST" name="m2" finished-at="2026-02-21T12:30:47 IST" duration-ms="148" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- m2 -->
+      </class> <!-- apiDemo.DeselizationData -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

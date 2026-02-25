@@ -1,0 +1,9 @@
+{
+  "firsr_name" : "Ravi",
+  "last_name" : "kumar",
+  "age" : "27",
+  "Degree" : {
+    "bachelor" : "BCA",
+    "master" : "MCA"
+  }
+}
